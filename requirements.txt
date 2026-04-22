@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+nltk
+matplotlib
+seaborn
+joblib
+streamlit
+plotly
+fpdf2
+deep-translator
+SpeechRecognition
+streamlit-lottie
+requests
+google-generativeai

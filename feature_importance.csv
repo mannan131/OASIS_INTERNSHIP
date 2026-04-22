@@ -1,0 +1,9 @@
+feature,importance
+coherence_score,0.20506907525481366
+repetition_rate,0.20312766972501492
+filler_word_ratio,0.18472535871750786
+type_token_ratio,0.12151588872814978
+info_units,0.11088902694722996
+noun_verb_ratio,0.06810921493359451
+response_length,0.06256600924096102
+avg_sentence_len,0.04399775645272826
